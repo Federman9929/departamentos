@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Este archivo es referencia, pero el layout se construye completamente
+    de forma programática en MainActivity.java para minimizar archivos.
+    Si prefieres usarlo, reemplaza setContentView(root) por
+    setContentView(R.layout.activity_main) y añade el ListView con id listView.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6FA">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="80dp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ecci_large"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Departamentos de Colombia"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:background="#FFFFFF"
+        android:textAlignment="center"
+        android:paddingTop="40dp"
+        android:paddingBottom="32dp"/>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp" />
+
+</LinearLayout>
